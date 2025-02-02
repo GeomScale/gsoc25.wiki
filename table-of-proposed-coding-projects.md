@@ -6,7 +6,9 @@ For more information please read the [official gsoc website](https://summerofcod
 
 ---
 
-The two main repositories of GeomScale is [volesti](https://github.com/GeomScale/volesti) (*C++ implementation and R interface*) and [dingo](https://github.com/GeomScale/dingo) (*Python package that uses C++ functions of volesti via Cython*). Proposed projects are related to those repositories. There are **two** types of coding projects: research and development (marked as *R&D* in the table below) and pure development (marked as *Dev* in the table below). *R&D* projects needs a deep understanding of the mathematical background in addition to the implementation details that are needed by the *Dev* projects. Typically the former is more demanding than the later but this also depends on the background of the contributor.   
+GeomScale hosts a few projects in different github repositories. The most mature one is [volesti](https://github.com/GeomScale/volesti) written in C++. Then there are two repositories that act as interfaces of volesti (i) [Rvolesti](https://github.com/GeomScale/Rvolesti) in *R* that also contains utilities for financial applications and (ii) and [dingo](https://github.com/GeomScale/dingo) written in *Python* (uses C++ functions of volesti via Cython) and contains utilities for biological applications. Finally, there is [PorQua](https://github.com/GeomScale/PorQua) a Python package for index replication in finance.
+
+Proposed projects are related to those repositories. There are **two** types of coding projects: research and development (marked as *R&D* in the table below) and pure development (marked as *Dev* in the table below). *R&D* projects needs a deep understanding of the mathematical background in addition to the implementation details that are needed by the *Dev* projects. Typically the former is more demanding than the later but this also depends on the background of the contributor.   
 
 ---
 
