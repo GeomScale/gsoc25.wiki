@@ -20,6 +20,7 @@ Contributors, please look for a project that interests you in the table below. B
 ---------------------------------|--------------------------|-----------|------|------|
 [Randomized SDP solver](https://github.com/GeomScale/gsoc25/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | Large | 350 |  
 [More efficient volume computation](https://github.com/GeomScale/gsoc25/wiki/Volume-computation) | R&D | C++ | Large | 350 |    
+[Non-convex sampling in dingo](https://github.com/GeomScale/gsoc25/wiki/non-convex-sampling) | R&D | C++ /Python| Large | 350 | 
 [Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc25/wiki/Exclude-Lpsolve) | Dev |  C++/R | Medium | 175 |  
 [Improve the Cpp implementation of rounding method in volesti library](https://github.com/GeomScale/gsoc25/wiki/Improve-the-Cpp---implementation-of-rounding-method-in-volesti-library) |  Dev | C++ | Medium | 175 |  
 [Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc25/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | Medium | 175 |
