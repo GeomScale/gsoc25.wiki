@@ -86,6 +86,7 @@ in Artificial Intelligence and Machine Learning.
 
 [11] Ari Pakman, Liam Paninski, [Exact Hamiltonian Monte Carlo for Truncated Multivariate Gaussians](https://arxiv.org/abs/1208.4118).
 
+[12] Topi Talvitie, Mikko Koivisto, [Approximate Counting of Linear Extensions in Practice](https://www.jair.org/index.php/jair/article/view/16374)
 ## Mentors
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an international expert in mathematical software, computational geometry, and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2020) and the R-project (2017-2019).
