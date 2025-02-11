@@ -1,5 +1,7 @@
 Welcome to the **GeomScale** Google Summer of Code 2025 wiki! 
 
+[GeomScale](https://geomscale.github.io) is an open-source organisation focused on scalable computational geometry and geometric statistics. It develops state-of-the-art algorithms and efficient implementations for sampling, optimization, and analysis of constraint spaces, driving advancements in fields such as machine learning, data analytics, and artificial intelligence. A key aspect of GeomScale's activities includes applying its software to real-world problems and developing specialized tools for quantitative finance and computational biology.
+
 This wiki will be the central hub of information regarding the **GeomScale** participation in the Google Summer of Code (GSoC) 2025. Administrators are Vissarion Fisikopoulos (<vissarion.fisikopoulos@gmail.com>), Apostolos Chalkis (<tolis.chal@gmail.com>) and Elias Tsigaridas (<elias.tsigaridas@gmail.com>). 
 
 Everyone who wants to participate in Google Summer of Code with **GeomScale** should:
