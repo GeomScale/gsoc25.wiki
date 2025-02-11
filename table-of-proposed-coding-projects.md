@@ -24,7 +24,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc25/wiki/Exclude-Lpsolve) | Dev |  C++/R | Medium | 175 |  
 [Improve the Cpp implementation of rounding method in volesti library](https://github.com/GeomScale/gsoc25/wiki/Improve-the-Cpp---implementation-of-rounding-method-in-volesti-library) |  Dev | C++ | Medium | 175 |  
 [Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc25/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | Medium | 175 |
-[Counting linear extensions with volume computation and applications in AI](https://github.com/GeomScale/gsoc25/wiki/Counting-linear-extensions-with-volume-computation) | R&D | C++ | Large | 350 |
+[Counting linear extensions with volume computation and applications in AI](https://github.com/GeomScale/gsoc25/wiki/Counting-linear-extensions-with-volume-computation-and-applications-in-AI) | R&D | C++ | Large | 350 |
 [Expose sampling and volume on spectrahedra to R interface of volesti](https://github.com/GeomScale/gsoc25/wiki/Spectrahedra-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Expose autodiff to R interface of volesti](https://github.com/GeomScale/gsoc25/wiki/Autodiff-R-interface) | Dev | R/Rcpp | Medium | 175 |
 
