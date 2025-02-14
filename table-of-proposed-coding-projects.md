@@ -29,6 +29,8 @@ Contributors, please look for a project that interests you in the table below. B
 [Expose autodiff to R interface of volesti](https://github.com/GeomScale/gsoc25/wiki/Autodiff-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Enhancing Rvolesti: Integration of Advanced Rounding Routines](https://github.com/GeomScale/gsoc25/wiki/Enhancing-Rvolesti-%E2%80%93-Integration-of-Advanced-Rounding-Routines) | Dev | R/Rcpp | Small | 90 |
 [Supporting Sparse Matrix Representation for H‐Polytopes in Rvolesti](https://github.com/GeomScale/gsoc25/wiki/Supporting-Sparse-Matrix-Representation-for-H%E2%80%90Polytopes-in-Rvolesti) | Dev | R/Rcpp | Small | 90 |
+[Developing a Comprehensive Unit Test Framework for PorQua](https://github.com/GeomScale/gsoc24/wiki/Developing-a-Comprehensive-Unit-Test-Framework-for-PorQua) | Dev | Python | Small | 90 |
+[Interactive Web API for PorQua](https://github.com/GeomScale/gsoc24/wiki/Interactive-Web-API-for-PorQua) | Dev | Python | Medium | 175 |
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
