@@ -42,3 +42,15 @@ PorQua differentiates itself from other backtesting libraries by its ability to 
   b. Machine learning models (LSTM and Learning to Rank) with the ability to predict stock returns and orderings.  
   c. A suite of technical analysis features for machine learning model training and portfolio construction.  
   d. Documentation and tutorials for the framework, making it accessible for both experienced quants and new users.
+
+
+**Difficulty**: Hard
+
+## Size 
+Large (350 hours) 
+
+## Mentors
+
+- [Bachelard Cyril](https://www.linkedin.com/in/cyril-bachelard/) <cyril.bachelard at quantarea.ch> He serves as the Head of Quant Engineering and is a founding partner at Quantarea, a quantitative Asset Manager in Switzerland. He has 12+ years of experience in quantitative portfolio management and systematic equity research. His areas of expertise include high-dimensional portfolio optimization, machine learning, and signal processing for dynamic asset allocation. Mentoring experience with GeomScale since 2024.
+
+- [Apostolos Chalkis](https://tolischal.github.io/) <tolis.chal at gmail.com> is a Research Engineer at Quantagonia GmbH. He is an expert in statistical software, computational geometry, and optimization, and has previous GSoC student experience (2018 & 2019) and mentoring experience with GeomScale (from 2020 to 2024).
