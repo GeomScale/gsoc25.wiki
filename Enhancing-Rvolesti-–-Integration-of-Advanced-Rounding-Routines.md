@@ -24,6 +24,11 @@ This project aims to bridge that gap by integrating the new rounding routines in
 - Improved performance and accuracy in volume computation and sampling tasks within R.  
 - Comprehensive documentation and examples to facilitate user adoption of the new features.  
 
+**Difficulty**: Easy
+
+## Size 
+Small (90 hours)  
+
 ## Skills Required
 
 - Proficiency in R and Rcpp for developing R interfaces to C++ code.  
