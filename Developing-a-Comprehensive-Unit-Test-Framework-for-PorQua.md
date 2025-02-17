@@ -32,6 +32,11 @@ This project aims to develop a **comprehensive unit test framework** for PorQua,
 - **Continuous Integration (CI) setup** to automatically run tests on every commit.  
 - **Better code reliability and maintainability**, making future development smoother.  
 
+**Difficulty**: Easy
+
+## Size 
+Small (90 hours)  
+
 ## Skills Required  
 
 - **Python, pytest, and unittest** for testing.  
