@@ -27,6 +27,11 @@ The `volesti` C++ library has recently introduced support for sparse matrix repr
 
 - Comprehensive documentation and examples to assist users in leveraging the new functionality.
 
+**Difficulty**: Easy
+
+## Size 
+Small (90 hours)  
+
 ## Skills Required
 
 - Proficiency in R and Rcpp for developing R interfaces to C++ code.
