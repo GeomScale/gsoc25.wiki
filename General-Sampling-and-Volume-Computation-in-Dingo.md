@@ -29,6 +29,11 @@ This project aims to:
 - **Simplified workflows** for common tasks, making it easier for users to get started with polytope sampling and volume computation.
 - **Comprehensive documentation** with practical examples that demonstrate the functionality of the library.
 
+**Difficulty**: Medium
+
+## Size 
+Large (350 hours)  
+
 ## Skills Required
 
 - **Python** (for working with existing code and improving bindings).
