@@ -11,7 +11,7 @@ This project aims to implement the Shake and Bake algorithm for sampling uniform
 - Integrate the new feature into dingo, enabling metabolic network analysis workflows to utilize boundary sampling.  
 - Provide comprehensive documentation, including usage examples and integration guides for both Rvolesti and dingo.  
 
-**Difficulty**: Hard
+## Difficulty: Hard
 
 ## Size 
 Large (350 hours)  
