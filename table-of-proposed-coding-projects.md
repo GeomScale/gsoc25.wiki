@@ -29,7 +29,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Expose autodiff to R interface of volesti](https://github.com/GeomScale/gsoc25/wiki/Autodiff-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Enhancing Rvolesti: Integration of Advanced Rounding Routines](https://github.com/GeomScale/gsoc25/wiki/Enhancing-Rvolesti-%E2%80%93-Integration-of-Advanced-Rounding-Routines) | Dev | R/Rcpp | Small | 90 |
 [Supporting Sparse Matrix Representation for H‐Polytopes in Rvolesti](https://github.com/GeomScale/gsoc25/wiki/Supporting-Sparse-Matrix-Representation-for-H%E2%80%90Polytopes-in-Rvolesti) | Dev | R/Rcpp | Small | 90 |
-[Developing a Comprehensive Unit Test Framework for PorQua](https://github.com/GeomScale/gsoc24/wiki/Developing-a-Comprehensive-Unit-Test-Framework-for-PorQua) | Dev | Python | Small | 90 |
+[Developing a Comprehensive Unit Test Framework for PorQua](https://github.com/GeomScale/gsoc25/wiki/Developing-a-Comprehensive-Unit-Test-Framework-for-PorQua) | Dev | Python | Small | 90 |
 [General Sampling and Volume Computation in Dingo](https://github.com/GeomScale/gsoc25/wiki/General-Sampling-and-Volume-Computation-in-Dingo)  | Dev | Python | Large | 350 |  
 [Interactive Web API for PorQua](https://github.com/GeomScale/gsoc25/wiki/Interactive-Web-API-for-PorQua) | Dev | Python | Medium | 175 |
 [PorQua – A Framework for Constructing and Backtesting Investment Strategies](https://github.com/GeomScale/gsoc25/wiki/PorQua-%E2%80%93-A-Framework-for-Constructing-and-Backtesting-Investment-Strategies)  | Dev | Python | Large | 350 |  
