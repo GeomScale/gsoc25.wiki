@@ -33,6 +33,7 @@ Contributors, please look for a project that interests you in the table below. B
 [General Sampling and Volume Computation in Dingo](https://github.com/GeomScale/gsoc25/wiki/General-Sampling-and-Volume-Computation-in-Dingo)  | Dev | Python | Large | 350 |  
 [Interactive Web API for PorQua](https://github.com/GeomScale/gsoc25/wiki/Interactive-Web-API-for-PorQua) | Dev | Python | Medium | 175 |
 [PorQua – A Framework for Constructing and Backtesting Investment Strategies](https://github.com/GeomScale/gsoc25/wiki/PorQua-%E2%80%93-A-Framework-for-Constructing-and-Backtesting-Investment-Strategies)  | Dev | Python | Large | 350 |  
+[Shake and Bake ‐ Sampling from the boundary of convex polytopes](https://github.com/GeomScale/gsoc25/wiki/Shake-and-Bake-%E2%80%90-Sampling-from-the-boundary-of-convex-polytopes)  | Dev | C++ | Large | 350 |  
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
