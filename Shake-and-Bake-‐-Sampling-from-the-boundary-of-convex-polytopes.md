@@ -4,12 +4,17 @@ This project aims to implement the Shake and Bake algorithm for sampling uniform
 
 # Technical Details
 
--- Implement the Shake and Bake algorithm in C++ within volesti. This algorithm is based on a Markov Chain Monte Carlo (MCMC) approach that generates points uniformly distributed on the boundary of a convex polytope.  
--- Ensure efficient handling of high-dimensional polytopes using advanced numerical techniques and optimizations.  
--- Design and implement robust unit tests and benchmarks to evaluate correctness and efficiency.  
--- Extend Rvolesti by adding an R interface for the new boundary sampling functionality, following existing volesti conventions.  
--- Integrate the new feature into dingo, enabling metabolic network analysis workflows to utilize boundary sampling.  
--- Provide comprehensive documentation, including usage examples and integration guides for both Rvolesti and dingo.  
+- Implement the Shake and Bake algorithm in C++ within volesti. This algorithm is based on a Markov Chain Monte Carlo (MCMC) approach that generates points uniformly distributed on the boundary of a convex polytope.  
+- Ensure efficient handling of high-dimensional polytopes using advanced numerical techniques and optimizations.  
+- Design and implement robust unit tests and benchmarks to evaluate correctness and efficiency.  
+- Extend Rvolesti by adding an R interface for the new boundary sampling functionality, following existing volesti conventions.  
+- Integrate the new feature into dingo, enabling metabolic network analysis workflows to utilize boundary sampling.  
+- Provide comprehensive documentation, including usage examples and integration guides for both Rvolesti and dingo.  
+
+**Difficulty**: Hard
+
+## Size 
+Large (350 hours)  
 
 # References
 
