@@ -32,6 +32,11 @@ Additionally, an **interactive Jupyter Notebook UI** using `ipywidgets` can be d
 - **Deployment-ready** API with Docker for easy usage. (optional)
 - **Comprehensive documentation and tutorials** for both API and UI usage.  
 
+**Difficulty**: Medium
+
+## Size 
+Medium (175 hours)  
+
 ## Skills Required  
 
 - **Python (FastAPI/Flask, Jupyter, ipywidgets)**  
