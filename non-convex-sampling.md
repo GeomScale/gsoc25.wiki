@@ -4,9 +4,11 @@ Flux sampling is challenging, and even when uniformity and strict statistical cr
 
 In this project the student has to exploit whether such aspects can be limited by integrating omics data in a metabolic model. 
 
-If so, the student will then develop further `dingo` approaches for leveraging sampling for biological inference. 
-Otherwise, they will need to assess the scalability and integration potential of non-convex sampling approaches (e.g., [3]) within the `dingo` library.
+If this is the case, then the student will develop further `dingo` approaches for leveraging sampling for biological inference. 
+Otherwise, the student will work towards assessing  the scalability and integration potential of non-convex sampling approaches (e.g., [3]) within the `dingo` library. 
 
+Sampling points in non-convex domains is a very challenging problem and we might need to introduce several ad hoc tools
+to make it efficient.
 
 ## References  
 
