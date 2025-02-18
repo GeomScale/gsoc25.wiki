@@ -1,7 +1,8 @@
 ## Description
 
-Dingo is a Python library for sampling from convex polytopes and mainly focuses in use cases from metabolic network analysis. Its current user interface is not very user-friendly for general polytope sampling and volume computation tasks. Additionally, some functions—both in Dingo and its underlying library, `volesti`—are not fully exposed or properly bound to Python, making it harder for users to leverage the full functionality of the library.
+Dingo is a Python library for sampling from convex polytopes and mainly focuses on problems and  domains coming from metabolic network analysis. Its current user interface is not very user-friendly for general polytope sampling and volume computation tasks. Additionally, some functions—both in Dingo and its underlying library, `volesti`—are not fully exposed or properly bound to Python, making it harder for users to leverage the full functionality of the library.
 
+Our goal is improve the usability and the interface of Dingo. 
 This project aims to:
 - Expose Python functions that are currently hidden or poorly bound, including those from `volesti`.
 - Simplify the process of defining polytopes and running sampling or volume computation algorithms.
