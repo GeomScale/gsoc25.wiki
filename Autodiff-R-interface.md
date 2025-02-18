@@ -1,13 +1,17 @@
 ## Overview 
 
-Automatic differentiation (autodiff) refers to a general way of taking
-a program which computes a value, and automatically constructing a
-procedure for computing derivatives of that value (https://en.wikipedia.org/wiki/Automatic_differentiation). 
-volesti C++ library supports automatic differentiation by using the [autodiff library](https://autodiff.github.io/).
+Automatic differentiation (autodiff) is a general procedure that performs the following task:
+Assume that the we have program that, for a given input, outputs the value
+of a function at the input; autodiff constructs another program that outputs the values of the derivatives 
+of the function on the input (https://en.wikipedia.org/wiki/Automatic_differentiation).
+This extremely useful, because in many cases the function is very complicated or even unknown 
+and the thus the explicit computation of the derivatives is out of the question. 
+volesti C++ library supports automatic differentiation through [autodiff library](https://autodiff.github.io/).
 
 ## Details of your coding project
 
-The contributor will edit the R function `sample_points` of `volesti` to support sampling with automatic differentation. That is, it will enable the user to pass only the definition of a function (from which they want to sample) without its derivatives. 
+The contributor will modify the R function `sample_points` of `volesti` to support sampling with automatic differentation. 
+In this way, the user will be able to pass only the definition of a function (from which they want to sample) without its derivatives. 
 
 **Difficulty**: Medium
 
