@@ -1,6 +1,6 @@
 ## Overview 
 
-The project targets a state-of-the-art implementation for solving SDP, based on sampling and randomized tools. As we can sample points independently, this approach could have an efficient parallel implementation.  
+The project targets a state-of-the-art implementation for solving SDP, based on sampling and randomized tools. The main idea consists in sampling (many) points  independently in the feasible region. The independency of the points allows to introduce parallelism, that we expect to speed up considerably the practical performance.
 
 ## Related work
 
@@ -18,6 +18,7 @@ References:
 
 The project aims to two implementations of randomized algorithms from [B1], [B2] for solving semi-definite programs. 
 There should also be a comparison with existing open-source SDP solvers like SDPA.
+We opt to perform experiments of various data sets against existing open source solver and also to quantify to speedup of parallelization.
 The code will be in C++ with R interfaces using `Rcpp`, following `volesti` structure. 
 Basic documentation for the R version is required.  
 
@@ -34,7 +35,7 @@ Large (350 hours)
 
 ## Expected impact
 
-The projects will provide GeomScale with a state-of-the-art randomized solver for semi-definite programming, that will be comparable and in many cases will be faster than traditional SDP solvers.
+The projects will provide GeomScale with a state-of-the-art randomized solver for semi-definite programming, that will be comparable and in many cases faster than traditional SDP solvers.
 
 ## Mentors
 
