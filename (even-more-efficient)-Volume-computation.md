@@ -3,6 +3,8 @@
 The problem of volume computation is fundamental in computational convex geometry and volesti provides, to our knowledge, the most efficient implementation today [1]. The latter is based on uniform sampling. 
 
 In this project the student has to exploit new non_uniform sampling algorithms to implement a new more efficient volume algorithm.
+Besides the implementation, we expect to have a detailed experimental performance overview of the current volume implementations
+on well known data sets (that are already present in volesti).
 Should the time permits, the student can also explore the impact of the new volume implementation to integration.
 
 ## References  
