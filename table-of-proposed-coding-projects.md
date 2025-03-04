@@ -19,18 +19,15 @@ Contributors, please look for a project that interests you in the table below. B
  Proposal                        | Type                  | Languages | Size | Hours |
 ---------------------------------|--------------------------|-----------|------|------|
 [Randomized SDP solver](https://github.com/GeomScale/gsoc25/wiki/Randomized-solver-for-Semidefinite-Programs) | R&D  | C++/R | Large | 350 |  
-[(even) More efficient volume computation](https://github.com/GeomScale/gsoc25/wiki/(even-more-efficient)-Volume-computation) | R&D | C++ | Large | 350 |    
 [Non-convex sampling in dingo](https://github.com/GeomScale/gsoc25/wiki/non-convex-sampling) | R&D | C++ /Python| Large | 350 | 
 [Exclude Lpsolve from R and C++ interfaces of volesti](https://github.com/GeomScale/gsoc25/wiki/Exclude-Lpsolve) | Dev |  C++/R | Medium | 175 |  
-[Improve the Cpp implementation of rounding method in volesti library](https://github.com/GeomScale/gsoc25/wiki/Improve-the-Cpp---implementation-of-rounding-method-in-volesti-library) |  Dev | C++ | Medium | 175 |  
-[Develop a new rounding method for convex polytopes](https://github.com/GeomScale/gsoc25/wiki/Develop-a-new-rounding-method-for-convex-polytopes) | Dev | C++ | Medium | 175 |
 [Counting linear extensions with volume computation and applications in AI](https://github.com/GeomScale/gsoc25/wiki/Counting-linear-extensions-with-volume-computation-and-applications-in-AI) | R&D | C++ | Large | 350 |
 [Expose sampling and volume on spectrahedra to R interface of volesti](https://github.com/GeomScale/gsoc25/wiki/Spectrahedra-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Expose autodiff to R interface of volesti](https://github.com/GeomScale/gsoc25/wiki/Autodiff-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Enhancing Rvolesti: Integration of Advanced Rounding Routines](https://github.com/GeomScale/gsoc25/wiki/Enhancing-Rvolesti-%E2%80%93-Integration-of-Advanced-Rounding-Routines) | Dev | R/Rcpp | Small | 90 |
 [Supporting Sparse Matrix Representation for H‐Polytopes in Rvolesti](https://github.com/GeomScale/gsoc25/wiki/Supporting-Sparse-Matrix-Representation-for-H%E2%80%90Polytopes-in-Rvolesti) | Dev | R/Rcpp | Small | 90 |
 [Developing a Comprehensive Unit Test Framework for PorQua](https://github.com/GeomScale/gsoc25/wiki/Developing-a-Comprehensive-Unit-Test-Framework-for-PorQua) | Dev | Python | Small | 90 |
-[General Sampling and Volume Computation in Dingo](https://github.com/GeomScale/gsoc25/wiki/General-Sampling-and-Volume-Computation-in-Dingo)  | Dev | Python | Large | 350 |  
+[General Sampling and Volume Computation in Dingo](https://github.com/GeomScale/gsoc25/wiki/General-Sampling-and-Volume-Computation-in-Dingo)  | Dev | Python | Medium | 175 |  
 [Interactive Web API for PorQua](https://github.com/GeomScale/gsoc25/wiki/Interactive-Web-API-for-PorQua) | Dev | Python | Medium | 175 |
 [PorQua – A Framework for Constructing and Backtesting Investment Strategies](https://github.com/GeomScale/gsoc25/wiki/PorQua-%E2%80%93-A-Framework-for-Constructing-and-Backtesting-Investment-Strategies)  | Dev | Python | Large | 350 |  
 [Shake and Bake ‐ Sampling from the boundary of convex polytopes](https://github.com/GeomScale/gsoc25/wiki/Shake-and-Bake-%E2%80%90-Sampling-from-the-boundary-of-convex-polytopes)  | Dev | C++ | Large | 350 |  
