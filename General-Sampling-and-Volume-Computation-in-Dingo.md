@@ -60,3 +60,14 @@ Large (350 hours)
 ## 🚀 Expected Impact
 
 By the end of this project, Dingo will be significantly more **accessible and user-friendly**, allowing users to perform polytope sampling and volume computation tasks with ease—without needing to dive into the intricacies of the codebase. 
+
+## Tests
+
+Identify Missing Bindings and Write a Simple Wrapper. There is a list of volesti functions that are not currently exposed in Dingo, identify at least one missing function and write a Python wrapper for it.
+
+-    Find functions available in volesti but missing in Dingo.
+-    Choose one function.
+-    Implement a Python wrapper by following the currently available ones in dingo.
+-    Provide a simple test script that demonstrates how to use the new binding.
+- Comment on the difficulties you found using the dingo's wrapping mechanism.
+
